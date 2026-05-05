@@ -1,0 +1,49 @@
+version: '3.8'
+
+services:
+  # Qdrant Vector Database
+  qdrant:
+    image: qdrant/qdrant
+    container_name: hawkins-qdrant
+    ports:
+      - "6333:6333"  # HTTP API
+      - "6334:6334"  # gRPC
+    volumes:
+      - qdrant_data:/qdrant/storage
+    networks:
+      - hawkins-network
+
+  # Neo4j Graph Database
+  neo4j:
+    image: neo4j:latest
+    container_name: hawkins-neo4j
+    ports:
+      - "7687:7687"    # Bolt protocol
+      - "7474:7474"    # HTTP
+      - "7473:7473"    # HTTPS
+    volumes:
+      - neo4j_data:/var/lib/neo4j/data
+      - neo4j_logs:/var/lib/neo4j/logs
+    environment:
+      NEO4J_AUTH: neo4j/5FtwgfmZHhj3HY82uhK5pbBbnXfzBwWO4F7kQC1IIgs
+      NEO4J_ACCEPT_LICENSE_AGREEMENT: "yes"
+      NEO4JLABS_PLUGINS: '["apoc"]'
+      NEO4J_dbms_security_procedures_unrestricted: 'apoc.*,apoc.meta.*'
+      NEO4J_dbms_security_procedures_allowlist: 'apoc.*,apoc.meta.*'
+      NEO4J_apoc_import_file_enabled: 'true'
+      NEO4J_apoc_export_file_enabled: 'true'
+      NEO4J_apoc_import_file_use__neo4j__config: 'true'
+    networks:
+      - hawkins-network
+
+volumes:
+  qdrant_data:
+    driver: local
+  neo4j_data:
+    driver: local
+  neo4j_logs:
+    driver: local
+
+networks:
+  hawkins-network:
+    driver: bridge
