@@ -118,5 +118,4 @@ python scripts/start_ngrok.py
 
 ---
 
-**Built for showing demo:** Hawkins Cookers Limited - Summer Internship Programme 2026 
-**Latency:** 2-4 seconds 
+**Built for showing demo:** Hawkins Cookers Limited - Summer Internship Programme 2026
