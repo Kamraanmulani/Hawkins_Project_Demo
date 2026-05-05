@@ -34,9 +34,9 @@ Bot replies on WhatsApp ✅
 
 Here's how the bot works in real WhatsApp conversations:
 
-![Demo 1](WhatsApp%20Image%202026-05-06%20at%201.25.45%20AM.jpeg)
-![Demo 2](WhatsApp%20Image%202026-05-06%20at%201.25.45%20AM%20(1).jpeg)
-![Demo 3](WhatsApp%20Image%202026-05-06%20at%201.25.46%20AM.jpeg)
+![Demo 1](whatsapp-demo-2.jpeg)
+![Demo 2](whatsapp-demo-3.jpeg)
+![Demo 3](whatsapp-demo-1.jpeg)
 
 *Screenshots showing real user interactions - cooking questions, troubleshooting, and instant responses in under 4 seconds.*
 
