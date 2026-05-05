@@ -1,10 +1,10 @@
-# 🍳 Hawkins Cooker AI Assistant
+# 🍳 Hawkins Cooker WhatsApp Chatbot (AI Assistant)
 
 **WhatsApp chatbot that helps Hawkins cooker users with recipes, maintenance, safety, and troubleshooting using AI + semantic search.**
 
 ---
 
-## What Is This?
+## Introduction
 
 A smart WhatsApp bot for Hawkins pressure cooker customers. Users ask questions like "How to cook rice?" or "My cooker won't whistle" and get instant, helpful answers in under 4 seconds. The bot pulls real info from a knowledge base of Hawkins documentation and uses AI to chat naturally.
 
@@ -27,6 +27,18 @@ Bot replies on WhatsApp ✅
 **Real Example:**
 - User: "How to cook rice?"  
 - Bot: "Just rinse it, add water (1:2), heat until whistle, then 4-6 min on low 🍚✨"
+
+---
+
+## 📱 Live Demo Screenshots
+
+Here's how the bot works in real WhatsApp conversations:
+
+![Demo 1](WhatsApp%20Image%202026-05-06%20at%201.25.45%20AM.jpeg)
+![Demo 2](WhatsApp%20Image%202026-05-06%20at%201.25.45%20AM%20(1).jpeg)
+![Demo 3](WhatsApp%20Image%202026-05-06%20at%201.25.46%20AM.jpeg)
+
+*Screenshots showing real user interactions - cooking questions, troubleshooting, and instant responses in under 4 seconds.*
 
 ---
 
