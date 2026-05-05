@@ -35,12 +35,16 @@ Bot replies on WhatsApp ✅
 Here's how the bot works in real WhatsApp conversations:
 
 <p align="center">
-  <img src="assets/whatsapp-demo-2.jpeg" width="220" alt="Demo 1" />
-  <img src="assets/whatsapp-demo-3.jpeg" width="220" alt="Demo 2" />
-  <img src="assets/whatsapp-demo-1.jpeg" width="220" alt="Demo 3" />
+  <img src="assets/whatsapp-demo-1.jpeg" width="200" alt="Demo 1 - Cooking Query" />
+  <img src="assets/whatsapp-demo-2.jpeg" width="200" alt="Demo 2 - Troubleshooting" />
 </p>
 
-*Screenshots showing real user interactions - cooking questions, troubleshooting, and instant responses in under 4 seconds.*
+<p align="center">
+  <img src="assets/whatsapp-demo-3.jpeg" width="200" alt="Demo 3 - Maintenance" />
+  <img src="assets/whatsapp-demo-4.jpeg" width="200" alt="Demo 4 - Product Info" />
+</p>
+
+*Screenshots showing real user interactions - cooking questions, troubleshooting, maintenance advice, and product information with instant responses in under 4 seconds.*
 
 ---
 
