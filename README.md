@@ -118,19 +118,5 @@ python scripts/start_ngrok.py
 
 ---
 
-## 🎓 What I Learned
-
-Building this taught me:
-- RAG architecture (semantic search + LLM)
-- Vector databases (Qdrant embeddings)
-- Graph databases (Neo4j relationships)
-- LLM integration & prompt engineering
-- API development (FastAPI production code)
-- Third-party integrations (Twilio, OpenAI)
-- Docker containerization
-- NLP & intent understanding
-
----
-
-**Built for:** Hawkins Cookers Limited - Summer Internship Programme 2026  
-**Status:** ✅ Production Ready | **Latency:** 2-4 seconds | **Knowledge Base:** 100 chunks
+**Built for showing demo:** Hawkins Cookers Limited - Summer Internship Programme 2026 
+**Latency:** 2-4 seconds 
